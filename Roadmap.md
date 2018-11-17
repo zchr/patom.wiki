@@ -2,10 +2,10 @@
 There are a handful of features that I'd like to build out before suggesting other people put their eyeballs on it. Some, especially UI tweaks, are more aesthetic and shouldn't stop me from asking people to try it out. But I know I'd ask for them.
 
 ## Connections
- - [ ] Modal to change the current connection
-   - [ ] Save button
-   - [ ] Save button triggers new PG client connection
-   - [ ] Cancel button
+ - [x] Modal to change the current connection
+   - [x] Save button
+   - [x] Save button triggers new PG client connection
+   - [x] Cancel button
  - [ ] Save the last 5 connections
    - [ ] Show them in a submenu, where you can toggle between them
 
