@@ -12,7 +12,7 @@ There are a handful of features that I'd like to build out before suggesting oth
 ## Queries
  - [ ] Set shortcuts (cmd-1, ..., cmd-9)
    - Not sure how you update these... for now they could just be hard coded
- - [ ] Suggest table and column names
+ - [x] Suggest table and column names
    - When the connection is established, query `information_schema.columns` and `information_schema.tables`, which can be suggestions for the user as they type
    - [ ] Add a button to refresh this information--or automatically refresh it after every write query
 
