@@ -14,7 +14,7 @@ There are a handful of features that I'd like to build out before suggesting oth
    - Not sure how you update these... for now they could just be hard coded
  - [x] Suggest table and column names
    - When the connection is established, query `information_schema.columns` and `information_schema.tables`, which can be suggestions for the user as they type
-   - [ ] Add a button to refresh this information--or automatically refresh it after every write query
+   - [x] Add a button to refresh this information
  - [x] Show information on query time and number of results
 
 
@@ -22,7 +22,7 @@ There are a handful of features that I'd like to build out before suggesting oth
 Nice to have, less necessary
  - [x] Results table: contain in a dock, not a footer
    - This would let the user quickly close it and change the height
-   - [ ] Change the width or center so small tables don't look beyond weird
+   - [x] Change the width or center so small tables don't look beyond weird
  - [x] Results table: freeze header to the top
    - [ ] Right click on a header to copy the column/sort it
  - [ ] Results table: highlight the row you hover over
