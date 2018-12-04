@@ -10,8 +10,8 @@ There are a handful of features that I'd like to build out before suggesting oth
    - [ ] Show them in a submenu, where you can toggle between them
 
 ## Queries
- - [ ] Set shortcuts (cmd-1, ..., cmd-9)
-   - Not sure how you update these... for now they could just be hard coded
+ - [x] Set shortcuts (cmd-3, cmd-4, cmd-5)
+   - [x] Handle shortcuts that come before and after the query itself by filling in `$$` placeholder
  - [x] Suggest table and column names
    - When the connection is established, query `information_schema.columns` and `information_schema.tables`, which can be suggestions for the user as they type
    - [x] Add a button to refresh this information
@@ -25,6 +25,6 @@ Nice to have, less necessary
    - [x] Change the width or center so small tables don't look beyond weird
  - [x] Results table: freeze header to the top
    - [ ] Right click on a header to copy the column/sort it
- - [ ] Results table: highlight the row you hover over
+ - [x] Results table: highlight the row you hover over
  - [ ] Button to (or automatically) open connection modal upon opening a new .sql file
  - [x] Style errors. Right now it's just big text where you'd expect a results table
